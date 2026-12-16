@@ -11,4 +11,4 @@
 
 .　　. 　 ˚　.　 　　˚　　　　　*　　 　　✦　　　.　　.　　　✦　　˚ 　　　 　　˚　.　*　　. 　˚ 
 
-![](https://komarev.com/ghpvc/?username=Shr1kes&style=for-the-badge&color=fff0d9) 
+![](https://komarev.com/ghpvc/?username=Shr1kes&style=for-the-badge&color=8aadcd) 
